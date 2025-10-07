@@ -1,0 +1,37 @@
+Prequisites:
+- TV Stick:
+    - Raspberry Pi 4B or 5 (4GB+)
+    - Flirc USB-Adapter
+    - ? Case
+    - ? HDMI Adapter
+    
+- Home Speaker with voice assist
+    - (Home)Server with Docker installed
+    - ? Case
+    - ? Speaker
+    - ? ESP32 bluetooth + wifi + usb c
+    - ? Touch Display
+    - ? Microphone
+    
+### TV Stick:
+
+#### 1. Install LibreELEC (or OSMC)
+
+#### 2. Setup the Flirc USB-Adapter with a TV Remote
+
+#### 3. Setup Miracast, HASS, Airplay, Chromecast
+
+#### 4. Install Netflix etc.
+
+#### 5. Install desired Skin
+
+#### Peripherals + Case
+
+
+### Speaker:
+
+#### Install Home Assistant + ESP Home
+
+#### ESP32 flashen
+
+#### Peripherals + Case
